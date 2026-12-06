@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: ra2_act1
+
+database:
+  url: jdbc:postgresql://localhost:5432/aadtex_db
+  username: aadtex_user
+  password: aadtex_pass
+  driver-class-name: org.postgresql.Driver
